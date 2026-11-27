@@ -35,7 +35,7 @@ fred:T10YIE,fred,T10YIE,yield,D,1D,none,False,pct,10Y breakeven inflation,2003-0
 fred:TB3MS,fred,TB3MS,yield,M,0D,none,False,pct,"3M T-bill, monthly average",1934-01-31,2026-10-31,1114,1114
 fred:UMCSENT,fred,UMCSENT,macro,M,1M,alfred,False,index,Michigan sentiment,1952-11-30,2026-09-30,1118,681
 fred:UNRATE,fred,UNRATE,macro,M,1M,alfred,False,pct,Unemployment rate,1948-01-31,2026-10-31,2343,945
-fred:VIXCLS,fred,VIXCLS,index,D,1D,none,False,,VIX close (FRED),1990-01-02,2026-11-24,9324,9324
+fred:VIXCLS,fred,VIXCLS,index,D,1D,none,False,,VIX close (FRED),1990-01-02,2026-11-26,9326,9326
 french:ff3:HML,french,ff3:HML,return,M,0D,none,False,,,1926-07-31,2026-09-30,1203,1203
 french:ff3:MKT_RF,french,ff3:MKT_RF,return,M,0D,none,False,,,1926-07-31,2026-09-30,1203,1203
 french:ff3:RF,french,ff3:RF,return,M,0D,none,False,,,1926-07-31,2026-09-30,1203,1203
@@ -539,4 +539,4 @@ yahoo:XLY:close,yahoo,XLY:close,price,D,0D,none,True,,Consumer discretionary sec
 yahoo:XLY:dividend,yahoo,XLY:dividend,dividend,D,0D,none,False,,Consumer discretionary sector SPDR dividend,1999-03-19,2026-09-21,111,111
 yahoo:XLY:split,yahoo,XLY:split,split,D,0D,none,False,,Consumer discretionary sector SPDR split,2025-12-05,2025-12-05,1,1
 yahoo:^GSPC:close,yahoo,^GSPC:close,index,D,0D,none,False,,S&P 500 price index,1927-12-30,2026-11-25,24844,24844
-yahoo:^VIX:close,yahoo,^VIX:close,index,D,0D,none,False,,CBOE VIX,1990-01-02,2026-11-25,9296,9296
+yahoo:^VIX:close,yahoo,^VIX:close,index,D,0D,none,False,,CBOE VIX,1990-01-02,2026-11-26,9297,9297

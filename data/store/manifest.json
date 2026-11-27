@@ -188,249 +188,256 @@
    "name": "delta-20261126T171120Z-18f3495d.csv.gz",
    "rows": 40,
    "sha256": "18f3495d5c63cedaf87d398aa6785ef1a8ac2cc987eeca70063d0d8e15478814"
+  },
+  {
+   "ingested_at": "2026-11-27T16:53:48Z",
+   "kind": "delta",
+   "name": "delta-20261127T165348Z-c5d99e27.csv.gz",
+   "rows": 3,
+   "sha256": "c5d99e276cdb95e515ea8e5000b036574bbf1c95ce78fc018ff0dc8aacab0130"
   }
  ],
  "format": 1,
  "series": {
   "bls:CES0000000001": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "bls:CUSR0000SA0": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "bls:CUSR0000SA0L1E": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "bls:LNS14000000": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "cftc:067651:noncomm_net": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "cftc:084691:noncomm_net": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "cftc:084691:open_interest": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "cftc:085692:noncomm_net": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "cftc:088691:noncomm_net": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "cftc:088691:open_interest": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "cftc:13874A:noncomm_net": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "fred:AAA": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "fred:BAA": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "fred:BAMLC0A0CM": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "fred:BAMLH0A0HYM2": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "fred:CPIAUCSL": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "fred:CPILFESL": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "fred:DFII10": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "fred:DGS10": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "fred:DGS2": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "fred:DGS3MO": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "fred:DTWEXBGS": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "fred:FEDFUNDS": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "fred:GS10": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "fred:HOUST": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "fred:ICSA": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "fred:INDPRO": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "fred:M2SL": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "fred:MICH": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "fred:NFCI": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "fred:PAYEMS": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "fred:PCEPILFE": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "fred:T10YIE": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "fred:TB3MS": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "fred:UMCSENT": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "fred:UNRATE": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "fred:VIXCLS": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "french:ff3:HML": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "french:ff3:MKT_RF": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "french:ff3:RF": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "french:ff3:SMB": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "french:ff5:CMA": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "french:ff5:RMW": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "french:ind10:DURBL": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "french:ind10:ENRGY": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "french:ind10:HITEC": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "french:ind10:HLTH": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "french:ind10:MANUF": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "french:ind10:NODUR": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "french:ind10:OTHER": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "french:ind10:SHOPS": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "french:ind10:TELCM": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "french:ind10:UTILS": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "french:mom:MOM": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "shiller:CAPE": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "shiller:CPI": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "shiller:D": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "shiller:E": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "shiller:GS10": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "shiller:P": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "static:FF_DURBL": {
    "last_fetch": "2026-10-28",
@@ -1909,336 +1916,336 @@
    "last_ingest": "2026-10-28T19:07:20Z"
   },
   "yahoo:BIL:close": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:BIL:dividend": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:BIL:split": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:CL=F:close": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:CPER:close": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:CPER:split": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:DBA:close": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:DBA:split": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:DBC:close": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:DBC:split": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:DX-Y.NYB:close": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:EEM:close": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:EEM:dividend": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:EEM:split": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:EFA:close": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:EFA:dividend": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:EFA:split": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:GC=F:close": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:GLD:close": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:GLD:split": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:HG=F:close": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:IEF:close": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:IEF:dividend": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:IEF:split": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:PPLT:close": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:PPLT:split": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:SHY:close": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:SHY:dividend": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:SHY:split": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:SI=F:close": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:SLV:close": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:SLV:split": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:SPY:close": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:SPY:dividend": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:SPY:split": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:TIP:close": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:TIP:dividend": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:TIP:split": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:TLT:close": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:TLT:dividend": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:TLT:split": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:UNG:close": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:UNG:split": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:USO:close": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:USO:split": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:VNQ:close": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:VNQ:dividend": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:VNQ:split": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:XLB:close": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:XLB:dividend": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:XLB:split": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:XLC:close": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:XLC:dividend": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:XLC:split": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:XLE:close": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:XLE:dividend": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:XLE:split": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:XLF:close": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:XLF:dividend": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:XLF:split": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:XLI:close": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:XLI:dividend": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:XLI:split": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:XLK:close": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:XLK:dividend": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:XLK:split": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:XLP:close": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:XLP:dividend": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:XLP:split": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:XLRE:close": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:XLRE:dividend": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:XLRE:split": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:XLU:close": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:XLU:dividend": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:XLU:split": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:XLV:close": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:XLV:dividend": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:XLV:split": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:XLY:close": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:XLY:dividend": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:XLY:split": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:^GSPC:close": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   },
   "yahoo:^VIX:close": {
-   "last_fetch": "2026-11-26",
-   "last_ingest": "2026-11-26T17:11:20Z"
+   "last_fetch": "2026-11-27",
+   "last_ingest": "2026-11-27T16:53:48Z"
   }
  },
  "sources": {
