@@ -3532,3 +3532,92 @@ ingested_at,series_id,check,status,detail
 2026-12-02T03:17:11Z,yahoo:XLY:close,gaps,ok,0 missing session(s) since 2024-12-01
 2026-12-02T03:17:11Z,yahoo:GC=F:close,cross_source,warn,returns differ by 3.41% on 2026-02-02 vs static:lbma:GOLD (last 20 common days)
 2026-12-02T03:17:11Z,yahoo:SI=F:close,cross_source,warn,returns differ by 18.63% on 2026-02-02 vs static:lbma:SILVER (last 20 common days)
+2026-12-03T07:59:46Z,yahoo:CL=F:close,schema,ok,dropped 1 row(s) of the unfinished session 2026-12-03
+2026-12-03T07:59:46Z,yahoo:DX-Y.NYB:close,schema,ok,dropped 1 row(s) of the unfinished session 2026-12-03
+2026-12-03T07:59:46Z,yahoo:GC=F:close,schema,ok,dropped 1 row(s) of the unfinished session 2026-12-03
+2026-12-03T07:59:46Z,yahoo:HG=F:close,schema,ok,dropped 1 row(s) of the unfinished session 2026-12-03
+2026-12-03T07:59:46Z,yahoo:SI=F:close,schema,ok,dropped 1 row(s) of the unfinished session 2026-12-03
+2026-12-03T07:59:46Z,yahoo:CL=F:close,revision,ok,1 small revision(s) below 0.5%
+2026-12-03T07:59:46Z,yahoo:DX-Y.NYB:close,revision,ok,1 small revision(s) below 0.5%
+2026-12-03T07:59:46Z,yahoo:GC=F:close,revision,warn,1 silent revision(s) above 0.5%: 2026-12-01 3599.5→3627.7; both vintages kept
+2026-12-03T07:59:46Z,yahoo:HG=F:close,revision,warn,1 silent revision(s) above 0.5%: 2026-12-01 5.581→5.504; both vintages kept
+2026-12-03T07:59:46Z,yahoo:SI=F:close,revision,ok,1 small revision(s) below 0.5%
+2026-12-03T07:59:46Z,fred:DTWEXBGS,staleness,warn,"last obs 2026-11-27, 3 sessions behind 2026-12-02"
+2026-12-03T07:59:46Z,yahoo:SPY:dividend,staleness,warn,"last obs 2026-09-18, 52 sessions behind 2026-12-02"
+2026-12-03T07:59:46Z,yahoo:SPY:split,staleness,warn,no observations at all
+2026-12-03T07:59:46Z,yahoo:EFA:dividend,staleness,warn,"last obs 2026-06-15, 118 sessions behind 2026-12-02"
+2026-12-03T07:59:46Z,yahoo:EFA:split,staleness,warn,"last obs 2005-06-09, 5404 sessions behind 2026-12-02"
+2026-12-03T07:59:46Z,yahoo:EEM:dividend,staleness,warn,"last obs 2026-06-15, 118 sessions behind 2026-12-02"
+2026-12-03T07:59:46Z,yahoo:EEM:split,staleness,warn,"last obs 2008-07-24, 4618 sessions behind 2026-12-02"
+2026-12-03T07:59:46Z,yahoo:TLT:dividend,staleness,warn,"last obs 2026-11-02, 21 sessions behind 2026-12-02"
+2026-12-03T07:59:46Z,yahoo:TLT:split,staleness,warn,no observations at all
+2026-12-03T07:59:46Z,yahoo:SHY:dividend,staleness,warn,"last obs 2026-11-02, 21 sessions behind 2026-12-02"
+2026-12-03T07:59:46Z,yahoo:SHY:split,staleness,warn,no observations at all
+2026-12-03T07:59:46Z,yahoo:IEF:dividend,staleness,warn,"last obs 2026-11-02, 21 sessions behind 2026-12-02"
+2026-12-03T07:59:46Z,yahoo:IEF:split,staleness,warn,no observations at all
+2026-12-03T07:59:46Z,yahoo:TIP:dividend,staleness,warn,"last obs 2026-11-02, 21 sessions behind 2026-12-02"
+2026-12-03T07:59:46Z,yahoo:TIP:split,staleness,warn,no observations at all
+2026-12-03T07:59:46Z,yahoo:GLD:split,staleness,warn,no observations at all
+2026-12-03T07:59:46Z,yahoo:SLV:split,staleness,warn,"last obs 2008-07-24, 4618 sessions behind 2026-12-02"
+2026-12-03T07:59:46Z,yahoo:PPLT:split,staleness,warn,"last obs 2026-05-18, 137 sessions behind 2026-12-02"
+2026-12-03T07:59:46Z,yahoo:DBC:split,staleness,warn,no observations at all
+2026-12-03T07:59:46Z,yahoo:USO:split,staleness,warn,"last obs 2020-04-29, 1657 sessions behind 2026-12-02"
+2026-12-03T07:59:46Z,yahoo:UNG:split,staleness,warn,"last obs 2024-01-24, 717 sessions behind 2026-12-02"
+2026-12-03T07:59:46Z,yahoo:CPER:split,staleness,warn,no observations at all
+2026-12-03T07:59:46Z,yahoo:DBA:split,staleness,warn,no observations at all
+2026-12-03T07:59:46Z,yahoo:VNQ:dividend,staleness,warn,"last obs 2026-09-23, 49 sessions behind 2026-12-02"
+2026-12-03T07:59:46Z,yahoo:VNQ:split,staleness,warn,no observations at all
+2026-12-03T07:59:46Z,yahoo:XLB:dividend,staleness,warn,"last obs 2026-09-21, 51 sessions behind 2026-12-02"
+2026-12-03T07:59:46Z,yahoo:XLB:split,staleness,warn,"last obs 2025-12-05, 248 sessions behind 2026-12-02"
+2026-12-03T07:59:46Z,yahoo:XLC:dividend,staleness,warn,"last obs 2026-09-21, 51 sessions behind 2026-12-02"
+2026-12-03T07:59:46Z,yahoo:XLC:split,staleness,warn,no observations at all
+2026-12-03T07:59:46Z,yahoo:XLE:dividend,staleness,warn,"last obs 2026-09-21, 51 sessions behind 2026-12-02"
+2026-12-03T07:59:46Z,yahoo:XLE:split,staleness,warn,"last obs 2025-12-05, 248 sessions behind 2026-12-02"
+2026-12-03T07:59:46Z,yahoo:XLF:dividend,staleness,warn,"last obs 2026-09-21, 51 sessions behind 2026-12-02"
+2026-12-03T07:59:46Z,yahoo:XLF:split,staleness,warn,"last obs 2016-09-19, 2565 sessions behind 2026-12-02"
+2026-12-03T07:59:46Z,yahoo:XLI:dividend,staleness,warn,"last obs 2026-09-21, 51 sessions behind 2026-12-02"
+2026-12-03T07:59:46Z,yahoo:XLI:split,staleness,warn,no observations at all
+2026-12-03T07:59:46Z,yahoo:XLK:dividend,staleness,warn,"last obs 2026-09-21, 51 sessions behind 2026-12-02"
+2026-12-03T07:59:46Z,yahoo:XLK:split,staleness,warn,"last obs 2025-12-05, 248 sessions behind 2026-12-02"
+2026-12-03T07:59:46Z,yahoo:XLP:dividend,staleness,warn,"last obs 2026-09-21, 51 sessions behind 2026-12-02"
+2026-12-03T07:59:46Z,yahoo:XLP:split,staleness,warn,no observations at all
+2026-12-03T07:59:46Z,yahoo:XLRE:dividend,staleness,warn,"last obs 2026-09-21, 51 sessions behind 2026-12-02"
+2026-12-03T07:59:46Z,yahoo:XLRE:split,staleness,warn,no observations at all
+2026-12-03T07:59:46Z,yahoo:XLU:dividend,staleness,warn,"last obs 2026-09-21, 51 sessions behind 2026-12-02"
+2026-12-03T07:59:46Z,yahoo:XLU:split,staleness,warn,"last obs 2025-12-05, 248 sessions behind 2026-12-02"
+2026-12-03T07:59:46Z,yahoo:XLV:dividend,staleness,warn,"last obs 2026-09-21, 51 sessions behind 2026-12-02"
+2026-12-03T07:59:46Z,yahoo:XLV:split,staleness,warn,no observations at all
+2026-12-03T07:59:46Z,yahoo:XLY:dividend,staleness,warn,"last obs 2026-09-21, 51 sessions behind 2026-12-02"
+2026-12-03T07:59:46Z,yahoo:XLY:split,staleness,warn,"last obs 2025-12-05, 248 sessions behind 2026-12-02"
+2026-12-03T07:59:46Z,yahoo:BIL:dividend,staleness,warn,"last obs 2026-11-02, 21 sessions behind 2026-12-02"
+2026-12-03T07:59:46Z,yahoo:BIL:split,staleness,warn,"last obs 2017-11-30, 2262 sessions behind 2026-12-02"
+2026-12-03T07:59:46Z,yahoo:BIL:close,gaps,ok,0 missing session(s) since 2024-12-02
+2026-12-03T07:59:46Z,yahoo:CPER:close,gaps,ok,0 missing session(s) since 2024-12-02
+2026-12-03T07:59:46Z,yahoo:DBA:close,gaps,ok,0 missing session(s) since 2024-12-02
+2026-12-03T07:59:46Z,yahoo:DBC:close,gaps,ok,0 missing session(s) since 2024-12-02
+2026-12-03T07:59:46Z,yahoo:EEM:close,gaps,ok,0 missing session(s) since 2024-12-02
+2026-12-03T07:59:46Z,yahoo:EFA:close,gaps,ok,0 missing session(s) since 2024-12-02
+2026-12-03T07:59:46Z,yahoo:GLD:close,gaps,ok,0 missing session(s) since 2024-12-02
+2026-12-03T07:59:46Z,yahoo:IEF:close,gaps,ok,0 missing session(s) since 2024-12-02
+2026-12-03T07:59:46Z,yahoo:PPLT:close,gaps,ok,0 missing session(s) since 2024-12-02
+2026-12-03T07:59:46Z,yahoo:SHY:close,gaps,ok,0 missing session(s) since 2024-12-02
+2026-12-03T07:59:46Z,yahoo:SLV:close,gaps,ok,0 missing session(s) since 2024-12-02
+2026-12-03T07:59:46Z,yahoo:SPY:close,gaps,ok,0 missing session(s) since 2024-12-02
+2026-12-03T07:59:46Z,yahoo:TIP:close,gaps,ok,0 missing session(s) since 2024-12-02
+2026-12-03T07:59:46Z,yahoo:TLT:close,gaps,ok,0 missing session(s) since 2024-12-02
+2026-12-03T07:59:46Z,yahoo:UNG:close,gaps,ok,0 missing session(s) since 2024-12-02
+2026-12-03T07:59:46Z,yahoo:USO:close,gaps,ok,0 missing session(s) since 2024-12-02
+2026-12-03T07:59:46Z,yahoo:VNQ:close,gaps,ok,0 missing session(s) since 2024-12-02
+2026-12-03T07:59:46Z,yahoo:XLB:close,gaps,ok,0 missing session(s) since 2024-12-02
+2026-12-03T07:59:46Z,yahoo:XLC:close,gaps,ok,0 missing session(s) since 2024-12-02
+2026-12-03T07:59:46Z,yahoo:XLE:close,gaps,ok,0 missing session(s) since 2024-12-02
+2026-12-03T07:59:46Z,yahoo:XLF:close,gaps,ok,0 missing session(s) since 2024-12-02
+2026-12-03T07:59:46Z,yahoo:XLI:close,gaps,ok,0 missing session(s) since 2024-12-02
+2026-12-03T07:59:46Z,yahoo:XLK:close,gaps,ok,0 missing session(s) since 2024-12-02
+2026-12-03T07:59:46Z,yahoo:XLP:close,gaps,ok,0 missing session(s) since 2024-12-02
+2026-12-03T07:59:46Z,yahoo:XLRE:close,gaps,ok,0 missing session(s) since 2024-12-02
+2026-12-03T07:59:46Z,yahoo:XLU:close,gaps,ok,0 missing session(s) since 2024-12-02
+2026-12-03T07:59:46Z,yahoo:XLV:close,gaps,ok,0 missing session(s) since 2024-12-02
+2026-12-03T07:59:46Z,yahoo:XLY:close,gaps,ok,0 missing session(s) since 2024-12-02
+2026-12-03T07:59:46Z,yahoo:GC=F:close,cross_source,warn,returns differ by 3.41% on 2026-02-02 vs static:lbma:GOLD (last 20 common days)
+2026-12-03T07:59:46Z,yahoo:SI=F:close,cross_source,warn,returns differ by 18.63% on 2026-02-02 vs static:lbma:SILVER (last 20 common days)
