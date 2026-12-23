@@ -1,7 +1,7 @@
 <!-- copy of 2026-11.md -->
 # Prognose der Anlageklassen – Entscheidung 2026-11-30
 
-Erstellt 2026-12-22 · Modell `composite_fed` v1 · Datenstand `2026-12-22T14:27:35Z/9c9b28a942` · gerankt SPY, IEF, GLD, SLV · nur Trend CPER · Cash BIL
+Erstellt 2026-12-23 · Modell `composite_fed` v1 · Datenstand `2026-12-23T14:10:34Z/c9e9136307` · gerankt SPY, IEF, GLD, SLV · nur Trend CPER · Cash BIL
 
 ## 1 Monat (Hauptprognose) – Status: `signal` (mindestens eine Wahrscheinlichkeit weicht um mehr als die Marge von 50 % ab; beschreibend, kein Verlässlichkeitsmass)
 

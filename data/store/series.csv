@@ -12,30 +12,30 @@ cftc:088691:open_interest,cftc,088691:open_interest,positioning,W,7D,none,False,
 cftc:13874A:noncomm_net,cftc,13874A:noncomm_net,positioning,W,7D,none,False,,E-mini S&P 500 non-commercial net,1997-09-16,2026-12-16,1523,1523
 fred:AAA,fred,AAA,yield,M,0D,none,False,pct,"Moody's Aaa, monthly average",1919-01-31,2026-11-30,1295,1295
 fred:BAA,fred,BAA,yield,M,0D,none,False,pct,"Moody's Baa, monthly average",1919-01-31,2026-11-30,1295,1295
-fred:BAMLC0A0CM,fred,BAMLC0A0CM,yield,D,1D,none,False,pct,ICE BofA US IG OAS,2023-10-24,2026-12-18,826,826
-fred:BAMLH0A0HYM2,fred,BAMLH0A0HYM2,yield,D,1D,none,False,pct,ICE BofA US HY OAS,2023-10-24,2026-12-18,827,827
+fred:BAMLC0A0CM,fred,BAMLC0A0CM,yield,D,1D,none,False,pct,ICE BofA US IG OAS,2023-10-24,2026-12-21,827,827
+fred:BAMLH0A0HYM2,fred,BAMLH0A0HYM2,yield,D,1D,none,False,pct,ICE BofA US HY OAS,2023-10-24,2026-12-21,828,828
 fred:CPIAUCSL,fred,CPIAUCSL,macro,M,1M,alfred,False,index,CPI-U SA,1947-01-31,2026-11-30,3123,689
 fred:CPILFESL,fred,CPILFESL,macro,M,1M,alfred,False,index,Core CPI SA,1957-01-31,2026-11-30,2739,856
-fred:DFII10,fred,DFII10,yield,D,1D,none,False,pct,10Y TIPS real yield,2003-01-02,2026-12-18,5995,5995
-fred:DGS10,fred,DGS10,yield,D,1D,none,False,pct,10Y Treasury CMT,1962-01-02,2026-12-18,16226,16226
-fred:DGS2,fred,DGS2,yield,D,1D,none,False,pct,2Y Treasury CMT,1976-06-01,2026-12-18,12634,12634
-fred:DGS3MO,fred,DGS3MO,yield,D,1D,none,False,pct,3M Treasury CMT,1981-09-01,2026-12-18,11324,11324
+fred:DFII10,fred,DFII10,yield,D,1D,none,False,pct,10Y TIPS real yield,2003-01-02,2026-12-21,5996,5996
+fred:DGS10,fred,DGS10,yield,D,1D,none,False,pct,10Y Treasury CMT,1962-01-02,2026-12-21,16227,16227
+fred:DGS2,fred,DGS2,yield,D,1D,none,False,pct,2Y Treasury CMT,1976-06-01,2026-12-21,12635,12635
+fred:DGS3MO,fred,DGS3MO,yield,D,1D,none,False,pct,3M Treasury CMT,1981-09-01,2026-12-21,11325,11325
 fred:DTWEXBGS,fred,DTWEXBGS,index,D,7D,none,False,,"Broad trade-weighted dollar (H.10, weekly release)",2006-01-02,2026-12-18,5255,5255
 fred:FEDFUNDS,fred,FEDFUNDS,yield,M,0D,none,False,pct,"Fed funds, monthly average",1954-07-31,2026-11-30,869,869
 fred:GS10,fred,GS10,yield,M,0D,none,False,pct,"10Y Treasury CMT, monthly average",1953-04-30,2026-11-30,884,884
 fred:HOUST,fred,HOUST,macro,M,1M,alfred,False,thousands,Housing starts,1959-01-31,2026-11-30,4627,809
 fred:ICSA,fred,ICSA,macro,W,6D,alfred,False,claims,"Initial claims (week ending Saturday, released Thursday)",1967-01-07,2026-12-12,10023,3118
 fred:INDPRO,fred,INDPRO,macro,M,1M,alfred,False,index,Industrial production,1919-01-31,2026-11-30,40168,1321
-fred:M2SL,fred,M2SL,macro,M,1M,alfred,False,bn USD,M2 money stock,1959-01-31,2026-10-31,28915,2184
+fred:M2SL,fred,M2SL,macro,M,1M,alfred,False,bn USD,M2 money stock,1959-01-31,2026-11-30,28918,2185
 fred:MICH,fred,MICH,macro,M,1M,alfred,False,pct,Michigan 1Y inflation expectations,1978-01-31,2026-09-30,840,585
-fred:NFCI,fred,NFCI,macro,W,6D,alfred,False,index,"Chicago Fed financial conditions (Friday, released Wednesday)",1971-01-08,2026-12-11,945633,2807
+fred:NFCI,fred,NFCI,macro,W,6D,alfred,False,index,"Chicago Fed financial conditions (Friday, released Wednesday)",1971-01-08,2026-12-18,946042,2808
 fred:PAYEMS,fred,PAYEMS,macro,M,1M,alfred,False,thousands,Nonfarm payrolls,1939-01-31,2026-11-30,13747,913
-fred:PCEPILFE,fred,PCEPILFE,macro,M,2M,alfred,False,index,Core PCE price index,1959-01-31,2026-10-31,8706,814
-fred:T10YIE,fred,T10YIE,yield,D,1D,none,False,pct,10Y breakeven inflation,2003-01-02,2026-12-21,5996,5996
+fred:PCEPILFE,fred,PCEPILFE,macro,M,2M,alfred,False,index,Core PCE price index,1959-01-31,2026-11-30,8711,815
+fred:T10YIE,fred,T10YIE,yield,D,1D,none,False,pct,10Y breakeven inflation,2003-01-02,2026-12-22,5997,5997
 fred:TB3MS,fred,TB3MS,yield,M,0D,none,False,pct,"3M T-bill, monthly average",1934-01-31,2026-11-30,1115,1115
 fred:UMCSENT,fred,UMCSENT,macro,M,1M,alfred,False,index,Michigan sentiment,1952-11-30,2026-09-30,1118,681
 fred:UNRATE,fred,UNRATE,macro,M,1M,alfred,False,pct,Unemployment rate,1948-01-31,2026-11-30,2344,946
-fred:VIXCLS,fred,VIXCLS,index,D,1D,none,False,,VIX close (FRED),1990-01-02,2026-12-18,9346,9342
+fred:VIXCLS,fred,VIXCLS,index,D,1D,none,False,,VIX close (FRED),1990-01-02,2026-12-21,9347,9343
 french:ff3:HML,french,ff3:HML,return,M,0D,none,False,,,1926-07-31,2026-10-31,1401,1204
 french:ff3:MKT_RF,french,ff3:MKT_RF,return,M,0D,none,False,,,1926-07-31,2026-10-31,1285,1204
 french:ff3:RF,french,ff3:RF,return,M,0D,none,False,,,1926-07-31,2026-10-31,1204,1204
@@ -460,7 +460,7 @@ stooq:XLY:close,stooq,XLY:close,price,D,0D,none,False,,Consumer discretionary se
 yahoo:BIL:close,yahoo,BIL:close,price,D,0D,none,True,,1-3M T-Bill ETF close,2007-05-30,2026-12-21,4923,4923
 yahoo:BIL:dividend,yahoo,BIL:dividend,dividend,D,0D,none,False,,1-3M T-Bill ETF dividend,2007-07-02,2026-12-01,130,130
 yahoo:BIL:split,yahoo,BIL:split,split,D,0D,none,False,,1-3M T-Bill ETF split,2017-11-30,2017-11-30,1,1
-yahoo:CL=F:close,yahoo,CL=F:close,price,D,0D,none,False,,WTI crude futures (front),2000-08-23,2026-12-21,6613,6610
+yahoo:CL=F:close,yahoo,CL=F:close,price,D,0D,none,False,,WTI crude futures (front),2000-08-23,2026-12-22,6614,6611
 yahoo:CPER:close,yahoo,CPER:close,price,D,0D,none,True,,Copper ETF close,2011-11-15,2026-12-21,3796,3796
 yahoo:CPER:split,yahoo,CPER:split,split,D,0D,none,False,,Copper ETF split,,,0,0
 yahoo:DBA:close,yahoo,DBA:close,price,D,0D,none,True,,Agriculture ETF close,2007-01-05,2026-12-21,5022,5022
@@ -474,10 +474,10 @@ yahoo:EEM:split,yahoo,EEM:split,split,D,0D,none,False,,MSCI EM ETF split,2005-06
 yahoo:EFA:close,yahoo,EFA:close,price,D,0D,none,True,,MSCI EAFE ETF close,2001-08-27,2026-12-21,6367,6367
 yahoo:EFA:dividend,yahoo,EFA:dividend,dividend,D,0D,none,False,,MSCI EAFE ETF dividend,2001-10-02,2026-12-15,48,48
 yahoo:EFA:split,yahoo,EFA:split,split,D,0D,none,False,,MSCI EAFE ETF split,2005-06-09,2005-06-09,1,1
-yahoo:GC=F:close,yahoo,GC=F:close,price,D,0D,none,False,,Gold futures (front),2000-08-30,2026-12-21,6606,6603
+yahoo:GC=F:close,yahoo,GC=F:close,price,D,0D,none,False,,Gold futures (front),2000-08-30,2026-12-22,6607,6604
 yahoo:GLD:close,yahoo,GLD:close,price,D,0D,none,True,,Gold ETF close,2004-11-18,2026-12-21,5557,5557
 yahoo:GLD:split,yahoo,GLD:split,split,D,0D,none,False,,Gold ETF split,,,0,0
-yahoo:HG=F:close,yahoo,HG=F:close,price,D,0D,none,False,,Copper futures (front),2000-08-30,2026-12-21,6611,6607
+yahoo:HG=F:close,yahoo,HG=F:close,price,D,0D,none,False,,Copper futures (front),2000-08-30,2026-12-22,6612,6608
 yahoo:IEF:close,yahoo,IEF:close,price,D,0D,none,True,,7-10y Treasury ETF close,2002-07-30,2026-12-21,6139,6139
 yahoo:IEF:dividend,yahoo,IEF:dividend,dividend,D,0D,none,False,,7-10y Treasury ETF dividend,2002-09-03,2026-12-18,294,294
 yahoo:IEF:split,yahoo,IEF:split,split,D,0D,none,False,,7-10y Treasury ETF split,,,0,0
@@ -486,7 +486,7 @@ yahoo:PPLT:split,yahoo,PPLT:split,split,D,0D,none,False,,Platinum ETF split,2026
 yahoo:SHY:close,yahoo,SHY:close,price,D,0D,none,True,,1-3y Treasury ETF close,2002-07-30,2026-12-21,6139,6139
 yahoo:SHY:dividend,yahoo,SHY:dividend,dividend,D,0D,none,False,,1-3y Treasury ETF dividend,2002-09-03,2026-12-18,293,293
 yahoo:SHY:split,yahoo,SHY:split,split,D,0D,none,False,,1-3y Treasury ETF split,,,0,0
-yahoo:SI=F:close,yahoo,SI=F:close,price,D,0D,none,False,,Silver futures (front),2000-08-30,2026-12-21,6608,6604
+yahoo:SI=F:close,yahoo,SI=F:close,price,D,0D,none,False,,Silver futures (front),2000-08-30,2026-12-22,6609,6605
 yahoo:SLV:close,yahoo,SLV:close,price,D,0D,none,True,,Silver ETF close,2006-04-28,2026-12-21,5195,5195
 yahoo:SLV:split,yahoo,SLV:split,split,D,0D,none,False,,Silver ETF split,2008-07-24,2008-07-24,1,1
 yahoo:SPY:close,yahoo,SPY:close,price,D,0D,none,True,,S&P 500 ETF close,1993-01-29,2026-12-21,8532,8532
