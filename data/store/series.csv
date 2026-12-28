@@ -12,8 +12,8 @@ cftc:088691:open_interest,cftc,088691:open_interest,positioning,W,7D,none,False,
 cftc:13874A:noncomm_net,cftc,13874A:noncomm_net,positioning,W,7D,none,False,,E-mini S&P 500 non-commercial net,1997-09-16,2026-12-21,1524,1524
 fred:AAA,fred,AAA,yield,M,0D,none,False,pct,"Moody's Aaa, monthly average",1919-01-31,2026-11-30,1295,1295
 fred:BAA,fred,BAA,yield,M,0D,none,False,pct,"Moody's Baa, monthly average",1919-01-31,2026-11-30,1295,1295
-fred:BAMLC0A0CM,fred,BAMLC0A0CM,yield,D,1D,none,False,pct,ICE BofA US IG OAS,2023-10-24,2026-12-23,829,829
-fred:BAMLH0A0HYM2,fred,BAMLH0A0HYM2,yield,D,1D,none,False,pct,ICE BofA US HY OAS,2023-10-24,2026-12-23,830,830
+fred:BAMLC0A0CM,fred,BAMLC0A0CM,yield,D,1D,none,False,pct,ICE BofA US IG OAS,2023-10-24,2026-12-24,830,830
+fred:BAMLH0A0HYM2,fred,BAMLH0A0HYM2,yield,D,1D,none,False,pct,ICE BofA US HY OAS,2023-10-24,2026-12-24,831,831
 fred:CPIAUCSL,fred,CPIAUCSL,macro,M,1M,alfred,False,index,CPI-U SA,1947-01-31,2026-11-30,3123,689
 fred:CPILFESL,fred,CPILFESL,macro,M,1M,alfred,False,index,Core CPI SA,1957-01-31,2026-11-30,2739,856
 fred:DFII10,fred,DFII10,yield,D,1D,none,False,pct,10Y TIPS real yield,2003-01-02,2026-12-22,5997,5997
@@ -35,7 +35,7 @@ fred:T10YIE,fred,T10YIE,yield,D,1D,none,False,pct,10Y breakeven inflation,2003-0
 fred:TB3MS,fred,TB3MS,yield,M,0D,none,False,pct,"3M T-bill, monthly average",1934-01-31,2026-11-30,1115,1115
 fred:UMCSENT,fred,UMCSENT,macro,M,1M,alfred,False,index,Michigan sentiment,1952-11-30,2026-09-30,1118,681
 fred:UNRATE,fred,UNRATE,macro,M,1M,alfred,False,pct,Unemployment rate,1948-01-31,2026-11-30,2344,946
-fred:VIXCLS,fred,VIXCLS,index,D,1D,none,False,,VIX close (FRED),1990-01-02,2026-12-23,9349,9345
+fred:VIXCLS,fred,VIXCLS,index,D,1D,none,False,,VIX close (FRED),1990-01-02,2026-12-24,9350,9346
 french:ff3:HML,french,ff3:HML,return,M,0D,none,False,,,1926-07-31,2026-10-31,1401,1204
 french:ff3:MKT_RF,french,ff3:MKT_RF,return,M,0D,none,False,,,1926-07-31,2026-10-31,1285,1204
 french:ff3:RF,french,ff3:RF,return,M,0D,none,False,,,1926-07-31,2026-10-31,1204,1204
