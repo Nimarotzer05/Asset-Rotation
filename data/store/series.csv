@@ -16,11 +16,11 @@ fred:BAMLC0A0CM,fred,BAMLC0A0CM,yield,D,1D,none,False,pct,ICE BofA US IG OAS,202
 fred:BAMLH0A0HYM2,fred,BAMLH0A0HYM2,yield,D,1D,none,False,pct,ICE BofA US HY OAS,2023-10-24,2026-12-24,831,831
 fred:CPIAUCSL,fred,CPIAUCSL,macro,M,1M,alfred,False,index,CPI-U SA,1947-01-31,2026-11-30,3123,689
 fred:CPILFESL,fred,CPILFESL,macro,M,1M,alfred,False,index,Core CPI SA,1957-01-31,2026-11-30,2739,856
-fred:DFII10,fred,DFII10,yield,D,1D,none,False,pct,10Y TIPS real yield,2003-01-02,2026-12-22,5997,5997
-fred:DGS10,fred,DGS10,yield,D,1D,none,False,pct,10Y Treasury CMT,1962-01-02,2026-12-22,16228,16228
-fred:DGS2,fred,DGS2,yield,D,1D,none,False,pct,2Y Treasury CMT,1976-06-01,2026-12-22,12636,12636
-fred:DGS3MO,fred,DGS3MO,yield,D,1D,none,False,pct,3M Treasury CMT,1981-09-01,2026-12-22,11326,11326
-fred:DTWEXBGS,fred,DTWEXBGS,index,D,7D,none,False,,"Broad trade-weighted dollar (H.10, weekly release)",2006-01-02,2026-12-18,5255,5255
+fred:DFII10,fred,DFII10,yield,D,1D,none,False,pct,10Y TIPS real yield,2003-01-02,2026-12-24,5999,5999
+fred:DGS10,fred,DGS10,yield,D,1D,none,False,pct,10Y Treasury CMT,1962-01-02,2026-12-24,16230,16230
+fred:DGS2,fred,DGS2,yield,D,1D,none,False,pct,2Y Treasury CMT,1976-06-01,2026-12-24,12638,12638
+fred:DGS3MO,fred,DGS3MO,yield,D,1D,none,False,pct,3M Treasury CMT,1981-09-01,2026-12-24,11328,11328
+fred:DTWEXBGS,fred,DTWEXBGS,index,D,7D,none,False,,"Broad trade-weighted dollar (H.10, weekly release)",2006-01-02,2026-12-24,5259,5259
 fred:FEDFUNDS,fred,FEDFUNDS,yield,M,0D,none,False,pct,"Fed funds, monthly average",1954-07-31,2026-11-30,869,869
 fred:GS10,fred,GS10,yield,M,0D,none,False,pct,"10Y Treasury CMT, monthly average",1953-04-30,2026-11-30,884,884
 fred:HOUST,fred,HOUST,macro,M,1M,alfred,False,thousands,Housing starts,1959-01-31,2026-11-30,4627,809
@@ -31,11 +31,11 @@ fred:MICH,fred,MICH,macro,M,1M,alfred,False,pct,Michigan 1Y inflation expectatio
 fred:NFCI,fred,NFCI,macro,W,6D,alfred,False,index,"Chicago Fed financial conditions (Friday, released Wednesday)",1971-01-08,2026-12-18,946042,2808
 fred:PAYEMS,fred,PAYEMS,macro,M,1M,alfred,False,thousands,Nonfarm payrolls,1939-01-31,2026-11-30,13747,913
 fred:PCEPILFE,fred,PCEPILFE,macro,M,2M,alfred,False,index,Core PCE price index,1959-01-31,2026-11-30,8711,815
-fred:T10YIE,fred,T10YIE,yield,D,1D,none,False,pct,10Y breakeven inflation,2003-01-02,2026-12-24,5999,5999
+fred:T10YIE,fred,T10YIE,yield,D,1D,none,False,pct,10Y breakeven inflation,2003-01-02,2026-12-28,6000,6000
 fred:TB3MS,fred,TB3MS,yield,M,0D,none,False,pct,"3M T-bill, monthly average",1934-01-31,2026-11-30,1115,1115
 fred:UMCSENT,fred,UMCSENT,macro,M,1M,alfred,False,index,Michigan sentiment,1952-11-30,2026-09-30,1118,681
 fred:UNRATE,fred,UNRATE,macro,M,1M,alfred,False,pct,Unemployment rate,1948-01-31,2026-11-30,2344,946
-fred:VIXCLS,fred,VIXCLS,index,D,1D,none,False,,VIX close (FRED),1990-01-02,2026-12-24,9350,9346
+fred:VIXCLS,fred,VIXCLS,index,D,1D,none,False,,VIX close (FRED),1990-01-02,2026-12-28,9351,9347
 french:ff3:HML,french,ff3:HML,return,M,0D,none,False,,,1926-07-31,2026-10-31,1401,1204
 french:ff3:MKT_RF,french,ff3:MKT_RF,return,M,0D,none,False,,,1926-07-31,2026-10-31,1285,1204
 french:ff3:RF,french,ff3:RF,return,M,0D,none,False,,,1926-07-31,2026-10-31,1204,1204
@@ -457,86 +457,86 @@ stooq:XLRE:close,stooq,XLRE:close,price,D,0D,none,False,,Real estate sector SPDR
 stooq:XLU:close,stooq,XLU:close,price,D,0D,none,False,,Utilities sector SPDR close,,,0,0
 stooq:XLV:close,stooq,XLV:close,price,D,0D,none,False,,Health care sector SPDR close,,,0,0
 stooq:XLY:close,stooq,XLY:close,price,D,0D,none,False,,Consumer discretionary sector SPDR close,,,0,0
-yahoo:BIL:close,yahoo,BIL:close,price,D,0D,none,True,,1-3M T-Bill ETF close,2007-05-30,2026-12-24,4926,4926
+yahoo:BIL:close,yahoo,BIL:close,price,D,0D,none,True,,1-3M T-Bill ETF close,2007-05-30,2026-12-28,4927,4927
 yahoo:BIL:dividend,yahoo,BIL:dividend,dividend,D,0D,none,False,,1-3M T-Bill ETF dividend,2007-07-02,2026-12-22,131,131
 yahoo:BIL:split,yahoo,BIL:split,split,D,0D,none,False,,1-3M T-Bill ETF split,2017-11-30,2017-11-30,1,1
-yahoo:CL=F:close,yahoo,CL=F:close,price,D,0D,none,False,,WTI crude futures (front),2000-08-23,2026-12-24,6616,6613
-yahoo:CPER:close,yahoo,CPER:close,price,D,0D,none,True,,Copper ETF close,2011-11-15,2026-12-24,3799,3799
+yahoo:CL=F:close,yahoo,CL=F:close,price,D,0D,none,False,,WTI crude futures (front),2000-08-23,2026-12-28,6617,6614
+yahoo:CPER:close,yahoo,CPER:close,price,D,0D,none,True,,Copper ETF close,2011-11-15,2026-12-28,3800,3800
 yahoo:CPER:split,yahoo,CPER:split,split,D,0D,none,False,,Copper ETF split,,,0,0
-yahoo:DBA:close,yahoo,DBA:close,price,D,0D,none,True,,Agriculture ETF close,2007-01-05,2026-12-24,5025,5025
+yahoo:DBA:close,yahoo,DBA:close,price,D,0D,none,True,,Agriculture ETF close,2007-01-05,2026-12-28,5026,5026
 yahoo:DBA:split,yahoo,DBA:split,split,D,0D,none,False,,Agriculture ETF split,,,0,0
-yahoo:DBC:close,yahoo,DBC:close,price,D,0D,none,True,,Commodity basket ETF close,2006-02-06,2026-12-24,5255,5255
+yahoo:DBC:close,yahoo,DBC:close,price,D,0D,none,True,,Commodity basket ETF close,2006-02-06,2026-12-28,5256,5256
 yahoo:DBC:split,yahoo,DBC:split,split,D,0D,none,False,,Commodity basket ETF split,,,0,0
-yahoo:DX-Y.NYB:close,yahoo,DX-Y.NYB:close,index,D,0D,none,False,,ICE US dollar index,1971-01-04,2026-12-24,14217,14214
-yahoo:EEM:close,yahoo,EEM:close,price,D,0D,none,True,,MSCI EM ETF close,2003-04-14,2026-12-24,5964,5964
+yahoo:DX-Y.NYB:close,yahoo,DX-Y.NYB:close,index,D,0D,none,False,,ICE US dollar index,1971-01-04,2026-12-28,14218,14215
+yahoo:EEM:close,yahoo,EEM:close,price,D,0D,none,True,,MSCI EM ETF close,2003-04-14,2026-12-28,5965,5965
 yahoo:EEM:dividend,yahoo,EEM:dividend,dividend,D,0D,none,False,,MSCI EM ETF dividend,2003-12-22,2026-12-15,48,48
 yahoo:EEM:split,yahoo,EEM:split,split,D,0D,none,False,,MSCI EM ETF split,2005-06-09,2008-07-24,2,2
-yahoo:EFA:close,yahoo,EFA:close,price,D,0D,none,True,,MSCI EAFE ETF close,2001-08-27,2026-12-24,6370,6370
+yahoo:EFA:close,yahoo,EFA:close,price,D,0D,none,True,,MSCI EAFE ETF close,2001-08-27,2026-12-28,6371,6371
 yahoo:EFA:dividend,yahoo,EFA:dividend,dividend,D,0D,none,False,,MSCI EAFE ETF dividend,2001-10-02,2026-12-15,48,48
 yahoo:EFA:split,yahoo,EFA:split,split,D,0D,none,False,,MSCI EAFE ETF split,2005-06-09,2005-06-09,1,1
-yahoo:GC=F:close,yahoo,GC=F:close,price,D,0D,none,False,,Gold futures (front),2000-08-30,2026-12-24,6609,6606
-yahoo:GLD:close,yahoo,GLD:close,price,D,0D,none,True,,Gold ETF close,2004-11-18,2026-12-24,5560,5560
+yahoo:GC=F:close,yahoo,GC=F:close,price,D,0D,none,False,,Gold futures (front),2000-08-30,2026-12-28,6610,6607
+yahoo:GLD:close,yahoo,GLD:close,price,D,0D,none,True,,Gold ETF close,2004-11-18,2026-12-28,5561,5561
 yahoo:GLD:split,yahoo,GLD:split,split,D,0D,none,False,,Gold ETF split,,,0,0
-yahoo:HG=F:close,yahoo,HG=F:close,price,D,0D,none,False,,Copper futures (front),2000-08-30,2026-12-24,6614,6610
-yahoo:IEF:close,yahoo,IEF:close,price,D,0D,none,True,,7-10y Treasury ETF close,2002-07-30,2026-12-24,6142,6142
+yahoo:HG=F:close,yahoo,HG=F:close,price,D,0D,none,False,,Copper futures (front),2000-08-30,2026-12-28,6615,6611
+yahoo:IEF:close,yahoo,IEF:close,price,D,0D,none,True,,7-10y Treasury ETF close,2002-07-30,2026-12-28,6143,6143
 yahoo:IEF:dividend,yahoo,IEF:dividend,dividend,D,0D,none,False,,7-10y Treasury ETF dividend,2002-09-03,2026-12-18,294,294
 yahoo:IEF:split,yahoo,IEF:split,split,D,0D,none,False,,7-10y Treasury ETF split,,,0,0
-yahoo:PPLT:close,yahoo,PPLT:close,price,D,0D,none,True,,Platinum ETF close,2010-01-08,2026-12-24,4267,4267
+yahoo:PPLT:close,yahoo,PPLT:close,price,D,0D,none,True,,Platinum ETF close,2010-01-08,2026-12-28,4268,4268
 yahoo:PPLT:split,yahoo,PPLT:split,split,D,0D,none,False,,Platinum ETF split,2026-05-18,2026-05-18,1,1
-yahoo:SHY:close,yahoo,SHY:close,price,D,0D,none,True,,1-3y Treasury ETF close,2002-07-30,2026-12-24,6142,6142
+yahoo:SHY:close,yahoo,SHY:close,price,D,0D,none,True,,1-3y Treasury ETF close,2002-07-30,2026-12-28,6143,6143
 yahoo:SHY:dividend,yahoo,SHY:dividend,dividend,D,0D,none,False,,1-3y Treasury ETF dividend,2002-09-03,2026-12-18,293,293
 yahoo:SHY:split,yahoo,SHY:split,split,D,0D,none,False,,1-3y Treasury ETF split,,,0,0
-yahoo:SI=F:close,yahoo,SI=F:close,price,D,0D,none,False,,Silver futures (front),2000-08-30,2026-12-24,6611,6607
-yahoo:SLV:close,yahoo,SLV:close,price,D,0D,none,True,,Silver ETF close,2006-04-28,2026-12-24,5198,5198
+yahoo:SI=F:close,yahoo,SI=F:close,price,D,0D,none,False,,Silver futures (front),2000-08-30,2026-12-28,6612,6608
+yahoo:SLV:close,yahoo,SLV:close,price,D,0D,none,True,,Silver ETF close,2006-04-28,2026-12-28,5199,5199
 yahoo:SLV:split,yahoo,SLV:split,split,D,0D,none,False,,Silver ETF split,2008-07-24,2008-07-24,1,1
-yahoo:SPY:close,yahoo,SPY:close,price,D,0D,none,True,,S&P 500 ETF close,1993-01-29,2026-12-24,8535,8535
+yahoo:SPY:close,yahoo,SPY:close,price,D,0D,none,True,,S&P 500 ETF close,1993-01-29,2026-12-28,8536,8536
 yahoo:SPY:dividend,yahoo,SPY:dividend,dividend,D,0D,none,False,,S&P 500 ETF dividend,1993-03-19,2026-12-18,137,137
 yahoo:SPY:split,yahoo,SPY:split,split,D,0D,none,False,,S&P 500 ETF split,,,0,0
-yahoo:TIP:close,yahoo,TIP:close,price,D,0D,none,True,,TIPS ETF close,2003-12-05,2026-12-24,5800,5800
+yahoo:TIP:close,yahoo,TIP:close,price,D,0D,none,True,,TIPS ETF close,2003-12-05,2026-12-28,5801,5801
 yahoo:TIP:dividend,yahoo,TIP:dividend,dividend,D,0D,none,False,,TIPS ETF dividend,2003-12-31,2026-12-01,204,204
 yahoo:TIP:split,yahoo,TIP:split,split,D,0D,none,False,,TIPS ETF split,,,0,0
-yahoo:TLT:close,yahoo,TLT:close,price,D,0D,none,True,,20y+ Treasury ETF close,2002-07-30,2026-12-24,6142,6142
+yahoo:TLT:close,yahoo,TLT:close,price,D,0D,none,True,,20y+ Treasury ETF close,2002-07-30,2026-12-28,6143,6143
 yahoo:TLT:dividend,yahoo,TLT:dividend,dividend,D,0D,none,False,,20y+ Treasury ETF dividend,2002-09-03,2026-12-18,292,292
 yahoo:TLT:split,yahoo,TLT:split,split,D,0D,none,False,,20y+ Treasury ETF split,,,0,0
-yahoo:UNG:close,yahoo,UNG:close,price,D,0D,none,True,,Natural gas ETF close,2007-04-18,2026-12-24,4955,4955
+yahoo:UNG:close,yahoo,UNG:close,price,D,0D,none,True,,Natural gas ETF close,2007-04-18,2026-12-28,4956,4956
 yahoo:UNG:split,yahoo,UNG:split,split,D,0D,none,False,,Natural gas ETF split,2011-03-09,2024-01-24,4,4
-yahoo:USO:close,yahoo,USO:close,price,D,0D,none,True,,Crude oil ETF close,2006-04-10,2026-12-24,5211,5211
+yahoo:USO:close,yahoo,USO:close,price,D,0D,none,True,,Crude oil ETF close,2006-04-10,2026-12-28,5212,5212
 yahoo:USO:split,yahoo,USO:split,split,D,0D,none,False,,Crude oil ETF split,2020-04-29,2020-04-29,1,1
-yahoo:VNQ:close,yahoo,VNQ:close,price,D,0D,none,True,,US REIT ETF close,2004-09-29,2026-12-24,5596,5596
+yahoo:VNQ:close,yahoo,VNQ:close,price,D,0D,none,True,,US REIT ETF close,2004-09-29,2026-12-28,5597,5597
 yahoo:VNQ:dividend,yahoo,VNQ:dividend,dividend,D,0D,none,False,,US REIT ETF dividend,2004-12-22,2026-12-21,89,89
 yahoo:VNQ:split,yahoo,VNQ:split,split,D,0D,none,False,,US REIT ETF split,,,0,0
-yahoo:XLB:close,yahoo,XLB:close,price,D,0D,none,True,,Materials sector SPDR close,1998-12-22,2026-12-24,7045,7045
+yahoo:XLB:close,yahoo,XLB:close,price,D,0D,none,True,,Materials sector SPDR close,1998-12-22,2026-12-28,7046,7046
 yahoo:XLB:dividend,yahoo,XLB:dividend,dividend,D,0D,none,False,,Materials sector SPDR dividend,1999-03-19,2026-12-21,112,112
 yahoo:XLB:split,yahoo,XLB:split,split,D,0D,none,False,,Materials sector SPDR split,2025-12-05,2025-12-05,1,1
-yahoo:XLC:close,yahoo,XLC:close,price,D,0D,none,True,,Communication services sector SPDR close,2018-06-19,2026-12-24,2142,2142
+yahoo:XLC:close,yahoo,XLC:close,price,D,0D,none,True,,Communication services sector SPDR close,2018-06-19,2026-12-28,2143,2143
 yahoo:XLC:dividend,yahoo,XLC:dividend,dividend,D,0D,none,False,,Communication services sector SPDR dividend,2018-09-21,2026-12-21,34,34
 yahoo:XLC:split,yahoo,XLC:split,split,D,0D,none,False,,Communication services sector SPDR split,,,0,0
-yahoo:XLE:close,yahoo,XLE:close,price,D,0D,none,True,,Energy sector SPDR close,1998-12-22,2026-12-24,7045,7045
+yahoo:XLE:close,yahoo,XLE:close,price,D,0D,none,True,,Energy sector SPDR close,1998-12-22,2026-12-28,7046,7046
 yahoo:XLE:dividend,yahoo,XLE:dividend,dividend,D,0D,none,False,,Energy sector SPDR dividend,1999-03-19,2026-12-21,113,113
 yahoo:XLE:split,yahoo,XLE:split,split,D,0D,none,False,,Energy sector SPDR split,2025-12-05,2025-12-05,1,1
-yahoo:XLF:close,yahoo,XLF:close,price,D,0D,none,True,,Financials sector SPDR close,1998-12-22,2026-12-24,7045,7045
+yahoo:XLF:close,yahoo,XLF:close,price,D,0D,none,True,,Financials sector SPDR close,1998-12-22,2026-12-28,7046,7046
 yahoo:XLF:dividend,yahoo,XLF:dividend,dividend,D,0D,none,False,,Financials sector SPDR dividend,1999-03-19,2026-12-21,112,112
 yahoo:XLF:split,yahoo,XLF:split,split,D,0D,none,False,,Financials sector SPDR split,2016-09-19,2016-09-19,1,1
-yahoo:XLI:close,yahoo,XLI:close,price,D,0D,none,True,,Industrials sector SPDR close,1998-12-22,2026-12-24,7045,7045
+yahoo:XLI:close,yahoo,XLI:close,price,D,0D,none,True,,Industrials sector SPDR close,1998-12-22,2026-12-28,7046,7046
 yahoo:XLI:dividend,yahoo,XLI:dividend,dividend,D,0D,none,False,,Industrials sector SPDR dividend,1999-03-19,2026-12-21,111,111
 yahoo:XLI:split,yahoo,XLI:split,split,D,0D,none,False,,Industrials sector SPDR split,,,0,0
-yahoo:XLK:close,yahoo,XLK:close,price,D,0D,none,True,,Technology sector SPDR close,1998-12-22,2026-12-24,7045,7045
+yahoo:XLK:close,yahoo,XLK:close,price,D,0D,none,True,,Technology sector SPDR close,1998-12-22,2026-12-28,7046,7046
 yahoo:XLK:dividend,yahoo,XLK:dividend,dividend,D,0D,none,False,,Technology sector SPDR dividend,1999-12-17,2026-12-21,86,86
 yahoo:XLK:split,yahoo,XLK:split,split,D,0D,none,False,,Technology sector SPDR split,2025-12-05,2025-12-05,1,1
-yahoo:XLP:close,yahoo,XLP:close,price,D,0D,none,True,,Consumer staples sector SPDR close,1998-12-22,2026-12-24,7045,7045
+yahoo:XLP:close,yahoo,XLP:close,price,D,0D,none,True,,Consumer staples sector SPDR close,1998-12-22,2026-12-28,7046,7046
 yahoo:XLP:dividend,yahoo,XLP:dividend,dividend,D,0D,none,False,,Consumer staples sector SPDR dividend,1999-03-19,2026-12-21,112,112
 yahoo:XLP:split,yahoo,XLP:split,split,D,0D,none,False,,Consumer staples sector SPDR split,,,0,0
-yahoo:XLRE:close,yahoo,XLRE:close,price,D,0D,none,True,,Real estate sector SPDR close,2015-10-08,2026-12-24,2820,2820
+yahoo:XLRE:close,yahoo,XLRE:close,price,D,0D,none,True,,Real estate sector SPDR close,2015-10-08,2026-12-28,2821,2821
 yahoo:XLRE:dividend,yahoo,XLRE:dividend,dividend,D,0D,none,False,,Real estate sector SPDR dividend,2015-12-18,2026-12-21,45,45
 yahoo:XLRE:split,yahoo,XLRE:split,split,D,0D,none,False,,Real estate sector SPDR split,,,0,0
-yahoo:XLU:close,yahoo,XLU:close,price,D,0D,none,True,,Utilities sector SPDR close,1998-12-22,2026-12-24,7045,7045
+yahoo:XLU:close,yahoo,XLU:close,price,D,0D,none,True,,Utilities sector SPDR close,1998-12-22,2026-12-28,7046,7046
 yahoo:XLU:dividend,yahoo,XLU:dividend,dividend,D,0D,none,False,,Utilities sector SPDR dividend,1999-03-19,2026-12-21,113,113
 yahoo:XLU:split,yahoo,XLU:split,split,D,0D,none,False,,Utilities sector SPDR split,2025-12-05,2025-12-05,1,1
-yahoo:XLV:close,yahoo,XLV:close,price,D,0D,none,True,,Health care sector SPDR close,1998-12-22,2026-12-24,7045,7045
+yahoo:XLV:close,yahoo,XLV:close,price,D,0D,none,True,,Health care sector SPDR close,1998-12-22,2026-12-28,7046,7046
 yahoo:XLV:dividend,yahoo,XLV:dividend,dividend,D,0D,none,False,,Health care sector SPDR dividend,1999-12-20,2026-12-21,107,107
 yahoo:XLV:split,yahoo,XLV:split,split,D,0D,none,False,,Health care sector SPDR split,,,0,0
-yahoo:XLY:close,yahoo,XLY:close,price,D,0D,none,True,,Consumer discretionary sector SPDR close,1998-12-22,2026-12-24,7045,7045
+yahoo:XLY:close,yahoo,XLY:close,price,D,0D,none,True,,Consumer discretionary sector SPDR close,1998-12-22,2026-12-28,7046,7046
 yahoo:XLY:dividend,yahoo,XLY:dividend,dividend,D,0D,none,False,,Consumer discretionary sector SPDR dividend,1999-03-19,2026-12-21,112,112
 yahoo:XLY:split,yahoo,XLY:split,split,D,0D,none,False,,Consumer discretionary sector SPDR split,2025-12-05,2025-12-05,1,1
-yahoo:^GSPC:close,yahoo,^GSPC:close,index,D,0D,none,False,,S&P 500 price index,1927-12-30,2026-12-24,24864,24864
-yahoo:^VIX:close,yahoo,^VIX:close,index,D,0D,none,False,,CBOE VIX,1990-01-02,2026-12-24,9317,9317
+yahoo:^GSPC:close,yahoo,^GSPC:close,index,D,0D,none,False,,S&P 500 price index,1927-12-30,2026-12-28,24865,24865
+yahoo:^VIX:close,yahoo,^VIX:close,index,D,0D,none,False,,CBOE VIX,1990-01-02,2026-12-28,9318,9318
